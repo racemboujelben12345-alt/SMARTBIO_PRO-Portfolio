@@ -27,6 +27,7 @@
         <a href="#project" data-i18n="navProject">Projet</a>
         <a href="#method" data-i18n="navMethod">Méthodologie</a>
         <a href="#architecture" data-i18n="navArchitecture">Architecture</a>
+        <a href="#demo" data-i18n="navDemo">Démo</a>
         <a href="#evidence" data-i18n="navEvidence">État scientifique</a>
       </nav>
       <div class="nav-actions">
@@ -127,10 +128,29 @@
       <p class="architecture-footnote" data-i18n="architectureFootnote">Aucune donnée patient ni image de dataset n’est hébergée dans ce site Portfolio.</p>
     </section>
 
+    <section class="section-muted section-block demo-section" id="demo">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="section-index">04 / PRODUCT DEMO</p>
+          <p class="eyebrow" data-i18n="demoEyebrow">DÉMONSTRATION DU PROJET</p>
+          <h2 data-i18n="demoTitle">Découvrez SMARTBIO_PRO en action.</h2>
+          <p class="section-intro" data-i18n="demoIntro">Une présentation visuelle de l’interface et du parcours de recherche. Cette démonstration illustre le prototype, sans constituer une preuve de validation clinique.</p>
+        </div>
+        <div class="demo-player reveal">
+          <video controls playsinline preload="metadata"
+                 aria-label="SMARTBIO_PRO demonstration video">
+            <source src="assets/videos/smartbio-pro-demo.mp4" type="video/mp4">
+            <span data-i18n="videoUnsupported">Votre navigateur ne prend pas en charge la lecture vidéo.</span>
+          </video>
+        </div>
+        <p class="demo-caption" data-i18n="demoCaption">Démonstration du prototype de recherche — non destiné au diagnostic médical.</p>
+      </div>
+    </section>
+
     <section class="section-muted section-block" id="evidence">
       <div class="section-shell">
         <div class="section-heading reveal">
-          <p class="section-index">04 / EVIDENCE</p><p class="eyebrow" data-i18n="evidenceEyebrow">ÉTAT SCIENTIFIQUE</p>
+          <p class="section-index">05 / EVIDENCE</p><p class="eyebrow" data-i18n="evidenceEyebrow">ÉTAT SCIENTIFIQUE</p>
           <h2 data-i18n="evidenceTitle">Présenter les audits, sans confondre structure et validation.</h2>
           <p class="section-intro" data-i18n="evidenceIntro">Les éléments ci-dessous décrivent l’état documenté des jeux de données et de leur préparation. Ils ne constituent pas des résultats de performance d’un modèle.</p>
         </div>
@@ -162,7 +182,7 @@
     </section>
 
     <section class="section-shell section-block principles-section">
-      <div class="section-heading reveal"><p class="section-index">05 / ENGINEERING</p><p class="eyebrow" data-i18n="principlesEyebrow">PRINCIPES D’INGÉNIERIE</p><h2 data-i18n="principlesTitle">Des garde-fous intégrés à la démarche.</h2></div>
+      <div class="section-heading reveal"><p class="section-index">06 / ENGINEERING</p><p class="eyebrow" data-i18n="principlesEyebrow">PRINCIPES D’INGÉNIERIE</p><h2 data-i18n="principlesTitle">Des garde-fous intégrés à la démarche.</h2></div>
       <div class="principle-grid">
         <article class="principle-card reveal"><span>01</span><h3 data-i18n="principle1Title">Séparation des axes</h3><p data-i18n="principle1Text">Aucune fusion des jeux de données Hb et bilirubine.</p></article>
         <article class="principle-card reveal"><span>02</span><h3 data-i18n="principle2Title">Séparation patient</h3><p data-i18n="principle2Text">Les partitions sont définies au niveau patient lorsque les identifiants le permettent.</p></article>

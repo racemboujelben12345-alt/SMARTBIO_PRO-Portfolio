@@ -2,6 +2,7 @@
 
 const translations = {
   fr: {
+    pageTitle:"SMARTBIO_PRO | Biomedical Research & Engineering", pageDescription:"Portfolio de recherche et développement biomédical : biomarqueurs optiques, qualité des images, traçabilité des références et audits de données.",
     skip:"Aller au contenu",navProject:"Projet",navMethod:"Méthodologie",navArchitecture:"Architecture",navEvidence:"État scientifique",navContact:"Contact",
     heroEyebrow:"INGÉNIERIE BIOMÉDICALE · RECHERCHE & DÉVELOPPEMENT",heroTitle:"La rigueur des données avant l’interprétation biologique.",
     heroDescription:"Un prototype de recherche qui explore l’analyse optique sur smartphone pour des travaux liés à l’hémoglobine et à la bilirubine. La démarche place la qualité des images, la traçabilité des références et la séparation des patients au centre du processus.",
@@ -19,6 +20,7 @@ const translations = {
     contactEyebrow:"ÉCHANGER / CONSULTER",contactTitle:"La transparence scientifique fait partie du produit.",contactText:"Consulter le dépôt Portfolio pour suivre la présentation publique et les évolutions documentées du projet.",contactButton:"Voir le dépôt GitHub",footerDescription:"Portfolio indépendant de recherche et développement biomédical.",footerScope:"Présentation publique · Code source principal non publié ici",backTop:"Retour en haut ↑"
   },
   en: {
+    pageTitle:"SMARTBIO_PRO | Biomedical Research & Engineering", pageDescription:"Biomedical research and development portfolio: optical biomarkers, image quality, reference traceability and data audits.",
     skip:"Skip to content",navProject:"Project",navMethod:"Methodology",navArchitecture:"Architecture",navEvidence:"Research status",navContact:"Contact",
     heroEyebrow:"BIOMEDICAL ENGINEERING · RESEARCH & DEVELOPMENT",heroTitle:"Data integrity before biological interpretation.",
     heroDescription:"A research prototype exploring smartphone-based optical analysis for work related to hemoglobin and bilirubin. Image quality, reference traceability and patient-level separation are central to the workflow.",
@@ -45,6 +47,9 @@ let currentLanguage="fr";
 function setLanguage(language){
   currentLanguage=language;
   document.documentElement.lang=language;
+  document.title=translations[language].pageTitle;
+  const descriptionMeta=document.querySelector('meta[name="description"]');
+  if(descriptionMeta) descriptionMeta.content=translations[language].pageDescription;
   document.querySelectorAll("[data-i18n]").forEach((element)=>{
     const translated=translations[language][element.dataset.i18n];
     if(translated) element.textContent=translated;
@@ -79,4 +84,68 @@ if("IntersectionObserver" in window){
   revealItems.forEach((item)=>observer.observe(item));
 }else{
   revealItems.forEach((item)=>item.classList.add("is-visible"));
+}
+
+
+// Accessible navigation, reading progress and back-to-top utility.
+const progressBar=document.createElement("div");
+progressBar.className="reading-progress";
+progressBar.setAttribute("aria-hidden","true");
+document.body.prepend(progressBar);
+
+const backToTop=document.createElement("button");
+backToTop.className="back-to-top";
+backToTop.type="button";
+backToTop.textContent="↑";
+backToTop.setAttribute("aria-label","Retour en haut de page");
+document.body.append(backToTop);
+
+function updateScrollUI(){
+  const scrollable=document.documentElement.scrollHeight-window.innerHeight;
+  const progress=scrollable>0?window.scrollY/scrollable:0;
+  progressBar.style.transform="scaleX("+Math.min(1,Math.max(0,progress))+")";
+  backToTop.classList.toggle("is-visible",window.scrollY>650);
+}
+window.addEventListener("scroll",updateScrollUI,{passive:true});
+window.addEventListener("resize",updateScrollUI);
+updateScrollUI();
+
+backToTop.addEventListener("click",()=>{
+  window.scrollTo({top:0,behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+});
+
+document.addEventListener("keydown",(event)=>{
+  if(event.key==="Escape" && primaryNav?.classList.contains("is-open")){
+    primaryNav.classList.remove("is-open");
+    menuToggle?.setAttribute("aria-expanded","false");
+    menuToggle?.setAttribute("aria-label","Ouvrir le menu");
+    menuToggle?.focus();
+  }
+});
+document.addEventListener("click",(event)=>{
+  if(primaryNav?.classList.contains("is-open") &&
+     !event.target.closest(".nav-shell")){
+    primaryNav.classList.remove("is-open");
+    menuToggle?.setAttribute("aria-expanded","false");
+    menuToggle?.setAttribute("aria-label","Ouvrir le menu");
+  }
+});
+
+const sectionLinks=[...document.querySelectorAll('.primary-nav a[href^="#"]')];
+const observedSections=sectionLinks
+  .map((link)=>document.querySelector(link.getAttribute("href")))
+  .filter(Boolean);
+if("IntersectionObserver" in window && observedSections.length){
+  const sectionObserver=new IntersectionObserver((entries)=>{
+    entries.forEach((entry)=>{
+      if(entry.isIntersecting){
+        sectionLinks.forEach((link)=>{
+          const active=link.getAttribute("href")==="#"+entry.target.id;
+          if(active) link.setAttribute("aria-current","location");
+          else link.removeAttribute("aria-current");
+        });
+      }
+    });
+  },{rootMargin:"-25% 0px -62% 0px",threshold:0});
+  observedSections.forEach((section)=>sectionObserver.observe(section));
 }

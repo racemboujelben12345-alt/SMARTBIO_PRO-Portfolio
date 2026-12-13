@@ -1,299 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SMARTBIO_PRO — Projet de recherche et développement en biomarqueurs optiques, qualité des données et technologies biomédicales.">
-  <meta name="theme-color" content="#f7f9fc">
-  <title>SMARTBIO_PRO | Biomedical Research Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="SMARTBIO_PRO — portfolio de recherche et développement en ingénierie biomédicale, biomarqueurs optiques, qualité des données et traçabilité scientifique.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SMARTBIO_PRO | Biomedical Research & Engineering">
+  <meta property="og:description" content="Une approche quality-first de la recherche sur les biomarqueurs optiques sur smartphone.">
+  <meta property="og:url" content="https://racemboujelben12345-alt.github.io/SMARTBIO_PRO-Portfolio/">
+  <title>SMARTBIO_PRO | Biomedical Research & Engineering</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-
-  <header class="navbar">
-    <a class="brand" href="#home">SMARTBIO<span>_PRO</span></a>
-    <nav aria-label="Navigation principale">
-      <a href="#about">Projet</a>
-      <a href="#approach">Approche</a>
-      <a href="#architecture">Architecture</a>
-      <a href="#evidence">État scientifique</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Contact</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="SMARTBIO_PRO — accueil">
+        <span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>SMARTBIO<span class="brand-accent">_PRO</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Ouvrir le menu"><span></span><span></span></button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigation principale">
+        <a href="#project" data-i18n="navProject">Projet</a>
+        <a href="#method" data-i18n="navMethod">Méthodologie</a>
+        <a href="#architecture" data-i18n="navArchitecture">Architecture</a>
+        <a href="#evidence" data-i18n="navEvidence">État scientifique</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch to English">EN</button>
+        <a class="nav-contact" href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-content">
-        <p class="eyebrow">BIOMEDICAL ENGINEERING · RESEARCH & DEVELOPMENT</p>
-        <h1>SMARTBIO<span>_PRO</span></h1>
-        <h2>La qualité des données au cœur de la recherche sur les biomarqueurs optiques.</h2>
-        <p class="hero-description">
-          Un prototype de recherche explorant l'analyse optique sur smartphone
-          pour l'étude de biomarqueurs liés à l'hémoglobine (Hb) et à la bilirubine.
-          Une approche fondée sur la qualité des images, la traçabilité des références
-          et la rigueur des protocoles expérimentaux.
-        </p>
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">INGÉNIERIE BIOMÉDICALE · RECHERCHE & DÉVELOPPEMENT</span></div>
+        <p class="hero-kicker">QUALITY-AWARE OPTICAL BIOMARKER RESEARCH</p>
+        <h1>SMARTBIO<span class="brand-accent">_PRO</span></h1>
+        <h2 data-i18n="heroTitle">La rigueur des données avant l’interprétation biologique.</h2>
+        <p class="hero-description" data-i18n="heroDescription">Un prototype de recherche qui explore l’analyse optique sur smartphone pour des travaux liés à l’hémoglobine et à la bilirubine. La démarche place la qualité des images, la traçabilité des références et la séparation des patients au centre du processus.</p>
         <div class="hero-actions">
-          <a class="button primary" href="#about">Découvrir le projet</a>
-          <a class="button secondary" href="#evidence">Voir l'état scientifique</a>
+          <a class="button button-primary" href="#project"><span data-i18n="heroCtaPrimary">Explorer le projet</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#evidence" data-i18n="heroCtaSecondary">Consulter les preuves</a>
         </div>
-        <p class="hero-note">Prototype de recherche non destiné au diagnostic médical.</p>
+        <div class="hero-footnote"><span class="footnote-dot"></span><span data-i18n="disclaimer">Prototype de recherche — non destiné au diagnostic médical.</span></div>
       </div>
+      <div class="hero-visual reveal" aria-label="Aperçu du processus de recherche">
+        <div class="visual-topline"><span>RESEARCH CONTROL FRAMEWORK</span><span>SBP / 01</span></div>
+        <div class="visual-core">
+          <div class="core-orbit orbit-a"></div><div class="core-orbit orbit-b"></div>
+          <div class="core-center"><span class="core-mark">SB</span><span class="core-caption">QUALITY<br>FIRST</span></div>
+          <span class="orbit-node node-a"></span><span class="orbit-node node-b"></span><span class="orbit-node node-c"></span>
+        </div>
+        <div class="visual-caption"><span class="caption-rule"></span><span data-i18n="visualCaption">Une chaîne de contrôle documentée, de l’image à l’évaluation.</span></div>
+        <div class="visual-tags"><span>IMAGE QUALITY</span><span>ROI</span><span>PROVENANCE</span><span>PATIENT SPLIT</span></div>
+      </div>
+    </section>
 
-      <div class="hero-panel">
-        <div class="panel-top">
-          <span class="status-dot"></span>
-          <span>RESEARCH OVERVIEW</span>
-          <span class="panel-version">01 / 01</span>
-        </div>
-        <div class="panel-main">
-          <div class="orbital">
-            <div class="orbital-ring ring-one"></div>
-            <div class="orbital-ring ring-two"></div>
-            <div class="orbital-core">BIO</div>
-            <span class="orbit-point point-one"></span>
-            <span class="orbit-point point-two"></span>
-          </div>
-          <p class="panel-label">QUALITY-AWARE RESEARCH</p>
-          <div class="panel-tags">
-            <span>Optical imaging</span>
-            <span>Data quality</span>
-            <span>Provenance</span>
-          </div>
-        </div>
-        <div class="panel-bottom">
-          <span>HEMOGLOBIN · BILIRUBIN</span>
-          <span class="panel-indicator">● RESEARCH</span>
+    <section class="metric-band" aria-label="Indicateurs des audits structurels">
+      <div class="metric-inner">
+        <article class="metric-item"><strong class="metric-value">02</strong><span class="metric-label" data-i18n="metricOne">Axes de recherche distincts</span><span class="metric-detail">Hb · Bilirubine</span></article>
+        <article class="metric-item"><strong class="metric-value">2,235</strong><span class="metric-label" data-i18n="metricTwo">Images dans l’audit NeoJaundice</span><span class="metric-detail">745 patients · 3 images / patient</span></article>
+        <article class="metric-item"><strong class="metric-value">1,500</strong><span class="metric-label" data-i18n="metricThree">ROI contrôlées géométriquement</span><span class="metric-detail">Yakimov 2024 · 250 identifiants</span></article>
+        <p class="metric-caveat" data-i18n="metricCaveat">Indicateurs d’audit de structure et de préparation des données — pas des métriques de performance clinique.</p>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="project">
+      <div class="section-heading reveal">
+        <p class="section-index">01 / PROJECT</p><p class="eyebrow" data-i18n="projectEyebrow">PRÉSENTATION DU PROJET</p>
+        <h2 data-i18n="projectTitle">Un environnement de recherche conçu autour de la qualité et de la traçabilité.</h2>
+        <p class="section-intro" data-i18n="projectIntro">SMARTBIO_PRO structure les étapes nécessaires à l’étude d’images biomédicales acquises par smartphone. L’objectif n’est pas de produire une promesse diagnostique, mais de rendre les contrôles, les limites et les décisions méthodologiques explicites.</p>
+      </div>
+      <div class="project-grid">
+        <div class="project-statement reveal"><span class="statement-label">RESEARCH PRINCIPLE</span><p data-i18n="projectStatement">Une donnée n’est exploitable que si son origine, sa qualité et son contexte de mesure peuvent être examinés.</p><div class="statement-signature"><span></span>SMARTBIO_PRO / RESEARCH FRAMEWORK</div></div>
+        <div class="project-details reveal">
+          <article class="detail-row"><span class="detail-number">A</span><div><h3 data-i18n="axisHbTitle">Hémoglobine (Hb)</h3><p data-i18n="axisHbText">Branche de recherche dédiée, avec ses propres données, références et contrôles.</p></div></article>
+          <article class="detail-row"><span class="detail-number">B</span><div><h3 data-i18n="axisBilTitle">Bilirubine</h3><p data-i18n="axisBilText">Branche de recherche distincte, sans mélange avec les données de l’axe Hb.</p></div></article>
+          <p class="separation-note"><span aria-hidden="true">↳</span><span data-i18n="separation">Les deux axes conservent des jeux de données et des protocoles séparés.</span></p>
         </div>
       </div>
     </section>
 
-    <section class="section about" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">01 — PRÉSENTATION</p>
-        <h2>Un projet à l'intersection du biomédical et du numérique.</h2>
-      </div>
-      <div class="about-grid">
-        <p class="lead">
-          SMARTBIO_PRO est un environnement de recherche conçu pour structurer
-          et contrôler les différentes étapes d'une analyse optique expérimentale.
-          L'objectif est d'étudier comment des images acquises par smartphone
-          peuvent être exploitées dans des travaux de recherche sur certains
-          biomarqueurs, tout en contrôlant leurs limites et leur qualité.
-        </p>
-        <div class="about-note">
-          <span class="note-number">02</span>
-          <h3>Deux axes indépendants</h3>
-          <p>
-            Les travaux sur l'hémoglobine et la bilirubine suivent des branches
-            spécifiques à leurs jeux de données. Les données et les références
-            des deux axes ne sont pas mélangées.
-          </p>
+    <section class="section-muted section-block" id="method">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="section-index">02 / METHOD</p><p class="eyebrow" data-i18n="methodEyebrow">MÉTHODOLOGIE</p>
+          <h2 data-i18n="methodTitle">Une chaîne de contrôle avant toute modélisation.</h2>
+          <p class="section-intro" data-i18n="methodIntro">Les contrôles critiques sont traités comme des conditions d’entrée. Lorsqu’une information essentielle manque, le processus doit le signaler au lieu de la supposer.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="section approach" id="approach">
-      <div class="section-heading">
-        <p class="eyebrow">02 — MÉTHODOLOGIE</p>
-        <h2>Une approche guidée par la qualité et la traçabilité.</h2>
-        <p class="section-intro">
-          Avant toute interprétation, le projet met l'accent sur les contrôles
-          nécessaires à une évaluation scientifique fiable.
-        </p>
-      </div>
-
-      <div class="cards-grid">
-        <article class="info-card">
-          <span class="card-index">01</span>
-          <div class="card-icon">◎</div>
-          <h3>Qualité des images</h3>
-          <p>
-            Contrôle des conditions d'acquisition et des critères de qualité
-            avant l'exploitation des images.
-          </p>
-        </article>
-        <article class="info-card">
-          <span class="card-index">02</span>
-          <div class="card-icon">⌖</div>
-          <h3>Régions d'intérêt</h3>
-          <p>
-            Définition et vérification géométrique des régions d'intérêt
-            (ROI) utilisées dans les analyses.
-          </p>
-        </article>
-        <article class="info-card">
-          <span class="card-index">03</span>
-          <div class="card-icon">⌁</div>
-          <h3>Provenance des références</h3>
-          <p>
-            Vérification de la traçabilité des valeurs de référence,
-            de leur méthode et de leurs métadonnées.
-          </p>
-        </article>
-        <article class="info-card">
-          <span class="card-index">04</span>
-          <div class="card-icon">⇄</div>
-          <h3>Séparation des patients</h3>
-          <p>
-            Organisation des partitions d'apprentissage, de validation
-            et de test au niveau des patients lorsque les données le permettent.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section architecture" id="architecture">
-      <div class="section-heading">
-        <p class="eyebrow">03 — ARCHITECTURE TECHNIQUE</p>
-        <h2>Une architecture modulaire.</h2>
-        <p class="section-intro">
-          Les composants logiciels sont organisés autour d'une interface,
-          d'une API et d'outils de recherche et de contrôle qualité.
-        </p>
-      </div>
-
-      <div class="architecture-flow">
-        <div class="architecture-node">
-          <span class="node-label">INTERFACE</span>
-          <h3>Expo / React Native</h3>
-          <p>Application mobile et interfaces de suivi.</p>
+        <div class="method-track">
+          <article class="method-step reveal"><span class="step-number">01</span><span class="step-code">INPUT / 01</span><h3 data-i18n="step1Title">Acquisition</h3><p data-i18n="step1Text">Examiner les informations disponibles sur l’image et ses conditions d’acquisition.</p><span class="step-output" data-i18n="step1Output">Métadonnées d’acquisition</span></article>
+          <article class="method-step reveal"><span class="step-number">02</span><span class="step-code">QUALITY / 02</span><h3 data-i18n="step2Title">Qualité image</h3><p data-i18n="step2Text">Contrôler les critères de qualité avant d’autoriser l’exploitation de l’image.</p><span class="step-output" data-i18n="step2Output">Décision qualité</span></article>
+          <article class="method-step reveal"><span class="step-number">03</span><span class="step-code">ROI / 03</span><h3 data-i18n="step3Title">Régions d’intérêt</h3><p data-i18n="step3Text">Définir les ROI et vérifier leur cohérence géométrique et leur contexte.</p><span class="step-output" data-i18n="step3Output">ROI contrôlées</span></article>
+          <article class="method-step reveal"><span class="step-number">04</span><span class="step-code">REFERENCE / 04</span><h3 data-i18n="step4Title">Provenance</h3><p data-i18n="step4Text">Vérifier la traçabilité de la mesure de référence, sa méthode et son lien avec le patient.</p><span class="step-output" data-i18n="step4Output">Référence traçable</span></article>
+          <article class="method-step reveal"><span class="step-number">05</span><span class="step-code">EVALUATION / 05</span><h3 data-i18n="step5Title">Séparation</h3><p data-i18n="step5Text">Séparer les patients entre les partitions pour limiter les fuites de données.</p><span class="step-output" data-i18n="step5Output">Partitions patient-disjointes</span></article>
         </div>
-        <div class="flow-arrow">→</div>
-        <div class="architecture-node">
-          <span class="node-label">BACKEND</span>
-          <h3>Node.js API</h3>
-          <p>Services applicatifs et échanges entre composants.</p>
+        <div class="gate-note reveal"><div class="gate-icon">!</div><div><strong data-i18n="gateTitle">Principe fail-closed</strong><p data-i18n="gateText">Une condition critique non satisfaite entraîne un statut de revue ou de blocage. Les valeurs manquantes ne sont pas remplacées par des hypothèses ou une imputation silencieuse.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="architecture">
+      <div class="section-heading reveal">
+        <p class="section-index">03 / SYSTEM</p><p class="eyebrow" data-i18n="architectureEyebrow">ARCHITECTURE LOGICIELLE</p>
+        <h2 data-i18n="architectureTitle">Des composants distincts, avec des responsabilités identifiables.</h2>
+        <p class="section-intro" data-i18n="architectureIntro">Une architecture orientée application, orchestration et outils de recherche. Le schéma décrit les rôles des composants, pas une affirmation que chaque flux est actuellement opérationnel.</p>
+      </div>
+      <div class="architecture-map reveal">
+        <article class="architecture-node"><span class="architecture-label">01 / CLIENT</span><div class="architecture-icon">UI</div><h3>Expo / React Native</h3><p data-i18n="mobileRole">Interface mobile et consultation des informations de recherche.</p></article>
+        <div class="architecture-link"><span data-i18n="request">REQUÊTE</span><i></i></div>
+        <article class="architecture-node"><span class="architecture-label">02 / API</span><div class="architecture-icon">API</div><h3>Node.js</h3><p data-i18n="apiRole">Couche de services applicatifs et d’orchestration des demandes.</p></article>
+        <div class="architecture-link"><span data-i18n="processing">TRAITEMENT</span><i></i></div>
+        <article class="architecture-node"><span class="architecture-label">03 / RESEARCH</span><div class="architecture-icon">Py</div><h3>Python Engine</h3><p data-i18n="pythonRole">Outils de recherche, contrôles qualité, ROI et audits de données.</p></article>
+      </div>
+      <div class="platform-boundary reveal"><div class="platform-mark">S</div><div><strong>Supabase</strong><p data-i18n="supabaseBoundary">Composant backend associé à la configuration du projet. Le stockage opérationnel des données patients et le transfert de fichiers ne sont pas revendiqués dans cette version publique.</p></div><span class="boundary-tag" data-i18n="boundaryTag">PÉRIMÈTRE À CONFIRMER</span></div>
+      <p class="architecture-footnote" data-i18n="architectureFootnote">Aucune donnée patient ni image de dataset n’est hébergée dans ce site Portfolio.</p>
+    </section>
+
+    <section class="section-muted section-block" id="evidence">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="section-index">04 / EVIDENCE</p><p class="eyebrow" data-i18n="evidenceEyebrow">ÉTAT SCIENTIFIQUE</p>
+          <h2 data-i18n="evidenceTitle">Présenter les audits, sans confondre structure et validation.</h2>
+          <p class="section-intro" data-i18n="evidenceIntro">Les éléments ci-dessous décrivent l’état documenté des jeux de données et de leur préparation. Ils ne constituent pas des résultats de performance d’un modèle.</p>
         </div>
-        <div class="flow-arrow">→</div>
-        <div class="architecture-node">
-          <span class="node-label">RESEARCH ENGINE</span>
-          <h3>Python</h3>
-          <p>Outils d'analyse, de qualité et de validation des données.</p>
+        <div class="evidence-stack">
+          <article class="dataset-card reveal">
+            <div class="dataset-header"><div><span class="dataset-axis">BILIRUBIN / DEVELOPMENT</span><h3>NeoJaundice</h3></div><span class="status-pill status-review" data-i18n="developmentOnly">Développement uniquement</span></div>
+            <div class="dataset-facts"><div><strong>2,235</strong><span data-i18n="neoImages">images / lignes auditées</span></div><div><strong>745</strong><span data-i18n="neoPatients">patients identifiés</span></div><div><strong>3</strong><span data-i18n="neoPerPatient">images par patient</span></div></div>
+            <div class="dataset-notes"><p><b class="note-label" data-i18n="audit">AUDIT</b><span data-i18n="neoAudit">Séparation patient-disjointe préparée pour les travaux de développement.</span></p><p><b class="note-label note-limitation" data-i18n="limitation">LIMITE</b><span data-i18n="neoLimit">Les identifiants de mesure de référence sont absents et plusieurs métadonnées de méthode et d’acquisition restent insuffisantes. Aucune validation quantitative n’est établie.</span></p></div>
+          </article>
+          <article class="dataset-card reveal">
+            <div class="dataset-header"><div><span class="dataset-axis">HEMOGLOBIN / DEVELOPMENT</span><h3>Yakimov 2024</h3></div><span class="status-pill status-review" data-i18n="developmentOnly">Développement uniquement</span></div>
+            <div class="dataset-facts"><div><strong>250</strong><span data-i18n="yakImages">images examinées</span></div><div><strong>250</strong><span data-i18n="yakPatients">identifiants associés</span></div><div><strong>1,500</strong><span data-i18n="yakRoi">ROI vérifiées géométriquement</span></div></div>
+            <div class="dataset-notes"><p><b class="note-label" data-i18n="audit">AUDIT</b><span data-i18n="yakAudit">Les boîtes ROI du sidecar ont fait l’objet de contrôles géométriques.</span></p><p><b class="note-label note-limitation" data-i18n="limitation">LIMITE</b><span data-i18n="yakLimit">La traçabilité des mesures de référence et les métadonnées d’acquisition nécessaires à une évaluation quantitative complète ne sont pas réunies.</span></p></div>
+          </article>
+          <article class="dataset-card dataset-card-compact reveal">
+            <div class="dataset-header"><div><span class="dataset-axis">SOFTWARE INTEGRATION</span><h3>SEWA</h3></div><span class="status-pill status-pending" data-i18n="pending">Validation en attente</span></div>
+            <p class="sewa-description" data-i18n="sewaText">Des éléments d’intégration logicielle existent. Les exigences de provenance et d’acquisition doivent toutefois être satisfaites avant toute conclusion de validation quantitative.</p>
+          </article>
         </div>
-      </div>
-
-      <div class="backend-note">
-        <strong>Supabase</strong>
-        <span>Composant backend associé à la configuration du projet. Les fonctions de stockage et de transfert de fichiers ne sont pas présentées comme opérationnelles dans cette version.</span>
-      </div>
-    </section>
-
-    <section class="section evidence" id="evidence">
-      <div class="section-heading">
-        <p class="eyebrow">04 — ÉTAT SCIENTIFIQUE</p>
-        <h2>Transparence sur les résultats et les limites.</h2>
-        <p class="section-intro">
-          Les audits structurels et techniques ne constituent pas, à eux seuls,
-          une validation quantitative ou clinique.
-        </p>
-      </div>
-
-      <div class="evidence-grid">
-        <article class="evidence-card">
-          <div class="evidence-top">
-            <span class="evidence-type">BILIRUBINE</span>
-            <span class="status-tag review">Développement</span>
-          </div>
-          <h3>NeoJaundice</h3>
-          <p>
-            Audit structurel documenté sur 2 235 images et 745 patients,
-            avec trois images par patient. Une séparation patient-disjointe
-            a été préparée pour les travaux de développement.
-          </p>
-          <div class="evidence-divider"></div>
-          <p class="limitation">
-            <strong>Limite :</strong> la traçabilité des mesures de référence
-            et plusieurs métadonnées d'acquisition restent insuffisantes.
-            Aucune validation quantitative n'est revendiquée.
-          </p>
-        </article>
-
-        <article class="evidence-card">
-          <div class="evidence-top">
-            <span class="evidence-type">HÉMOGLOBINE</span>
-            <span class="status-tag review">Développement</span>
-          </div>
-          <h3>Yakimov 2024</h3>
-          <p>
-            Vérification d'un ensemble de 250 images associées à 250 identifiants
-            de patients, avec contrôle géométrique de 1 500 régions d'intérêt.
-          </p>
-          <div class="evidence-divider"></div>
-          <p class="limitation">
-            <strong>Limite :</strong> les informations de référence et d'acquisition
-            nécessaires à une évaluation quantitative complète ne sont pas encore
-            réunies. Les données restent au stade de développement.
-          </p>
-        </article>
-
-        <article class="evidence-card">
-          <div class="evidence-top">
-            <span class="evidence-type">INTÉGRATION LOGICIELLE</span>
-            <span class="status-tag pending">En attente</span>
-          </div>
-          <h3>SEWA</h3>
-          <p>
-            Des éléments d'intégration logicielle sont présents dans le projet.
-          </p>
-          <div class="evidence-divider"></div>
-          <p class="limitation">
-            <strong>Limite :</strong> les exigences de provenance et d'acquisition
-            doivent être satisfaites avant de conclure à une validation quantitative.
-          </p>
-        </article>
-      </div>
-
-      <div class="scientific-statement">
-        <span class="statement-mark">!</span>
-        <p>
-          <strong>Position scientifique :</strong> SMARTBIO_PRO est un prototype
-          de recherche. Aucune performance diagnostique, validation clinique
-          ou aptitude à remplacer une mesure médicale de référence n'est revendiquée.
-        </p>
+        <div class="validation-matrix reveal">
+          <div class="matrix-heading"><span data-i18n="matrixTitle">NIVEAUX DE PREUVE</span><span data-i18n="matrixStatus">ÉTAT DOCUMENTÉ</span></div>
+          <div class="matrix-row"><span data-i18n="matrixSoftware">Développement logiciel</span><b class="state-present" data-i18n="matrixPresent">Composants développés</b></div>
+          <div class="matrix-row"><span data-i18n="matrixStructure">Audits structurels</span><b class="state-present" data-i18n="matrixAudited">Contrôles documentés</b></div>
+          <div class="matrix-row"><span data-i18n="matrixQuant">Validation quantitative</span><b class="state-pending" data-i18n="matrixNotEstablished">Non établie</b></div>
+          <div class="matrix-row"><span data-i18n="matrixClinical">Validation clinique</span><b class="state-na" data-i18n="matrixNotPerformed">Non réalisée</b></div>
+        </div>
+        <div class="scientific-boundary reveal"><span class="boundary-symbol">!</span><p><strong data-i18n="boundaryTitle">Limite d’interprétation.</strong> <span data-i18n="boundaryText">SMARTBIO_PRO est un prototype de recherche. Aucune performance diagnostique, validation clinique ou capacité à remplacer une mesure médicale de référence n’est revendiquée.</span></p></div>
       </div>
     </section>
 
-    <section class="section technology">
-      <div class="section-heading">
-        <p class="eyebrow">05 — TECHNOLOGIES</p>
-        <h2>Technologies mobilisées.</h2>
-      </div>
-      <div class="technology-list">
-        <span>Python</span>
-        <span>Machine Learning</span>
-        <span>Expo</span>
-        <span>React Native</span>
-        <span>Node.js</span>
-        <span>Supabase</span>
-        <span>Git</span>
-        <span>GitHub</span>
+    <section class="section-shell section-block principles-section">
+      <div class="section-heading reveal"><p class="section-index">05 / ENGINEERING</p><p class="eyebrow" data-i18n="principlesEyebrow">PRINCIPES D’INGÉNIERIE</p><h2 data-i18n="principlesTitle">Des garde-fous intégrés à la démarche.</h2></div>
+      <div class="principle-grid">
+        <article class="principle-card reveal"><span>01</span><h3 data-i18n="principle1Title">Séparation des axes</h3><p data-i18n="principle1Text">Aucune fusion des jeux de données Hb et bilirubine.</p></article>
+        <article class="principle-card reveal"><span>02</span><h3 data-i18n="principle2Title">Séparation patient</h3><p data-i18n="principle2Text">Les partitions sont définies au niveau patient lorsque les identifiants le permettent.</p></article>
+        <article class="principle-card reveal"><span>03</span><h3 data-i18n="principle3Title">Traçabilité explicite</h3><p data-i18n="principle3Text">La provenance des cibles et des acquisitions fait partie des conditions d’évaluation.</p></article>
+        <article class="principle-card reveal"><span>04</span><h3 data-i18n="principle4Title">Pas d’imputation silencieuse</h3><p data-i18n="principle4Text">Les informations critiques manquantes restent signalées comme manquantes.</p></article>
       </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <p class="eyebrow">06 — CONTACT & LIENS</p>
-      <h2>Construire une recherche biomédicale plus rigoureuse.</h2>
-      <p>
-        SMARTBIO_PRO présente une démarche de recherche en évolution,
-        centrée sur la qualité des données, la reproductibilité et la transparence scientifique.
-      </p>
-      <a class="button primary" href="https://github.com/racemboujelben12345-alt/SMARTBIO_PRO-Portfolio" target="_blank" rel="noopener noreferrer">
-        Consulter le dépôt Portfolio
-      </a>
-      <p class="contact-note">
-        Ce dépôt public présente le projet. Le code source du projet principal
-        n'est pas publié dans ce Portfolio.
-      </p>
+    <section class="contact-section" id="contact">
+      <div class="contact-inner section-shell reveal">
+        <div><p class="eyebrow" data-i18n="contactEyebrow">ÉCHANGER / CONSULTER</p><h2 data-i18n="contactTitle">La transparence scientifique fait partie du produit.</h2><p data-i18n="contactText">Consulter le dépôt Portfolio pour suivre la présentation publique et les évolutions documentées du projet.</p></div>
+        <a class="button button-light" href="https://github.com/racemboujelben12345-alt/SMARTBIO_PRO-Portfolio" target="_blank" rel="noopener noreferrer"><span data-i18n="contactButton">Voir le dépôt GitHub</span><span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <a class="brand" href="#home">SMARTBIO<span>_PRO</span></a>
-    <p>Portfolio de recherche · <span id="year">2026</span></p>
-    <p class="footer-small">Prototype de recherche — Non destiné au diagnostic médical.</p>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="#home"><span class="brand-symbol" aria-hidden="true"><i></i><i></i><i></i></span><span>SMARTBIO<span class="brand-accent">_PRO</span></span></a>
+      <p data-i18n="footerDescription">Portfolio indépendant de recherche et développement biomédical.</p>
+      <span class="footer-note" data-i18n="disclaimer">Prototype de recherche — non destiné au diagnostic médical.</span>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> SMARTBIO_PRO</span><span data-i18n="footerScope">Présentation publique · Code source principal non publié ici</span><a href="#home" data-i18n="backTop">Retour en haut ↑</a></div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

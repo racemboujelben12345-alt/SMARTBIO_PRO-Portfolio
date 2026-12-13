@@ -263,3 +263,170 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .back-to-top { transition: none !important; }
 }
+
+
+/* ==========================================================
+   TABLET HERO COMPOSITION + RESEARCH SIGNAL PANEL
+   Based on the supplied browser screenshot (tablet-width view)
+   ========================================================== */
+.visual-signals {
+  width: min(100%, 390px);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 12px auto 14px;
+}
+.visual-signals > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 9px 8px;
+  border: 1px solid rgba(193,207,225,.9);
+  border-radius: 8px;
+  background: rgba(255,255,255,.76);
+  box-shadow: 0 4px 12px rgba(26,48,79,.035);
+}
+.signal-code {
+  color: #8a9bb0;
+  font-size: .49rem;
+  font-weight: 850;
+  letter-spacing: .08em;
+}
+.visual-signals strong {
+  overflow-wrap: anywhere;
+  color: #263b58;
+  font-size: .68rem;
+  line-height: 1.25;
+}
+.visual-signals em {
+  color: var(--teal);
+  font-size: .49rem;
+  font-style: normal;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+@media (min-width: 681px) and (max-width: 980px) {
+  .hero {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1.06fr) minmax(250px, .94fr);
+    align-items: center;
+    gap: clamp(18px, 3vw, 30px);
+    padding-block: 48px 54px;
+  }
+  .hero h1 {
+    font-size: clamp(2.05rem, 4.9vw, 3.1rem);
+    letter-spacing: -.085em;
+    white-space: nowrap;
+  }
+  .hero h2 {
+    margin-top: 17px;
+    font-size: clamp(1.3rem, 2.55vw, 1.7rem);
+    line-height: 1.2;
+  }
+  .hero-description {
+    font-size: .86rem;
+    line-height: 1.68;
+  }
+  .hero-actions {
+    gap: 8px;
+    margin-top: 21px;
+  }
+  .hero-actions .button {
+    min-height: 43px;
+    padding-inline: 12px;
+    font-size: .75rem;
+  }
+  .hero-footnote {
+    align-items: flex-start;
+    font-size: .69rem;
+    line-height: 1.45;
+  }
+  .hero-visual {
+    min-height: 0;
+    padding: 18px 13px 16px;
+    border-radius: 18px;
+  }
+  .visual-topline {
+    font-size: .52rem;
+  }
+  .visual-core {
+    width: min(100%, 260px);
+    margin-block: 7px 0;
+  }
+  .core-center {
+    width: 96px;
+    height: 96px;
+  }
+  .core-mark { font-size: 1.7rem; }
+  .visual-caption {
+    margin-bottom: 9px;
+    font-size: .68rem;
+    line-height: 1.45;
+  }
+  .visual-signals {
+    gap: 5px;
+    margin-block: 8px 10px;
+  }
+  .visual-signals > div {
+    gap: 4px;
+    padding: 7px 6px;
+  }
+  .signal-code,
+  .visual-signals em {
+    font-size: .42rem;
+  }
+  .visual-signals strong {
+    font-size: .57rem;
+  }
+  .visual-tags { gap: 5px; }
+  .visual-tags span {
+    padding: 4px 6px;
+    font-size: .46rem;
+  }
+}
+@media (max-width: 680px) {
+  .hero {
+    padding-top: 43px;
+  }
+  .hero-visual {
+    min-height: 0;
+    padding: 18px 14px 16px;
+  }
+  .visual-core {
+    width: min(100%, 260px);
+    margin-block: 7px 0;
+  }
+  .visual-signals {
+    gap: 6px;
+    margin-block: 9px 11px;
+  }
+  .visual-signals > div {
+    padding: 8px 6px;
+  }
+  .signal-code,
+  .visual-signals em {
+    font-size: .43rem;
+  }
+  .visual-signals strong {
+    font-size: .59rem;
+  }
+}
+@media (max-width: 380px) {
+  .visual-signals {
+    grid-template-columns: 1fr;
+  }
+  .visual-signals > div {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr auto;
+    align-items: center;
+    gap: 5px;
+  }
+  .signal-code,
+  .visual-signals em {
+    font-size: .46rem;
+  }
+  .visual-signals strong {
+    font-size: .61rem;
+  }
+}

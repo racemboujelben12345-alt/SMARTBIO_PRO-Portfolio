@@ -36,6 +36,8 @@ Critical missing information is reported rather than silently assumed or imputed
 
 Software integration elements are present, but provenance and acquisition requirements remain to be satisfied before quantitative validation can be claimed.
 
+Dataset-specific citations, licence notes, and reuse conditions are maintained in [Dataset Attribution and Reuse Notes](docs/DATASET_ATTRIBUTION.md).
+
 ## Software architecture
 
 The public overview describes the intended roles of an Expo / React Native interface, a Node.js application API and Python research tools. Supabase is associated with the project configuration; this portfolio does not claim operational patient-data storage or file transfer.
